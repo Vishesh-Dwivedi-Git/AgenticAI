@@ -40,3 +40,8 @@ print(ask("My name is Apurvvv !", "chat-2"))
 print(ask("What is my name? also give the weather of the nepal", "chat-2"))   
 
 print(agent.get_state({"configurable": {"thread_id": "chat-1"}}).values["messages"])
+
+
+#long term memory is just overall users chat context or system information 
+# excutent using store form db or inmemory using namespace,key , and Text 
+
